@@ -1,35 +1,35 @@
-<main class="cart">
-  <header class="cart__header">
-    <h1>Seu carrinho</h1>
+<main class="carrinho">
+  <header class="carrinho-cabecalho">
+    <h1>Relatório do Carrinho</h1>
     @if (totalItens() > 0) {
       <p>{{ totalItens() }} {{ totalItens() === 1 ? 'item' : 'itens' }}</p>
     }
   </header>
 
   @if (itens().length === 0) {
-    <section class="empty">
+    <section class="vazio">
       <h2>Seu carrinho está vazio</h2>
       <p>Adicione produtos para ver o resumo do pedido aqui.</p>
-      <a class="btn btn--primary" href="/">Continuar comprando</a>
+      <a class="botao botao-principal" routerLink="/produtos">Continuar comprando</a>
     </section>
   } @else {
-    <div class="cart__layout">
-      <section class="items" aria-label="Itens do carrinho">
+    <div class="carrinho-layout">
+      <section class="itens" aria-label="Itens do carrinho">
         @for (item of itens(); track item.id) {
           <article class="item">
-            <div class="item__thumb" [style.background]="item.cor" aria-hidden="true">
+            <div class="item-miniatura" [style.background]="item.cor" aria-hidden="true">
               {{ item.nome.charAt(0) }}
             </div>
 
-            <div class="item__info">
+            <div class="item-info">
               <h2>{{ item.nome }}</h2>
               @if (item.variacao) {
-                <p class="item__variant">{{ item.variacao }}</p>
+                <p class="item-variacao">{{ item.variacao }}</p>
               }
               <button type="button" class="link" (click)="removerItem(item.id)">Remover</button>
             </div>
 
-            <div class="qty" role="group" [attr.aria-label]="'Quantidade de ' + item.nome">
+            <div class="quantidade" role="group" [attr.aria-label]="'Quantidade de ' + item.nome">
               <button
                 type="button"
                 (click)="alterarQuantidade(item.id, -1)"
@@ -44,7 +44,7 @@
               >+</button>
             </div>
 
-            <div class="item__price">
+            <div class="item-preco">
               <strong>{{ item.preco * item.quantidade | currency: 'BRL' : 'symbol' : '1.2-2' : 'pt-BR' }}</strong>
               @if (item.quantidade > 1) {
                 <small>{{ item.preco | currency: 'BRL' : 'symbol' : '1.2-2' : 'pt-BR' }} cada</small>
@@ -53,13 +53,13 @@
           </article>
         }
 
-        <button type="button" class="link link--muted" (click)="limpar()">Esvaziar carrinho</button>
+        <button type="button" class="link link-cinza" (click)="limpar()">Esvaziar carrinho</button>
       </section>
 
-      <aside class="summary" aria-label="Resumo do pedido">
+      <aside class="resumo" aria-label="Resumo do pedido">
         <h2>Resumo do pedido</h2>
 
-        <div class="shipping">
+        <div class="frete">
           @if (faltaParaFreteGratis() > 0) {
             <p>
               Faltam
@@ -69,39 +69,39 @@
           } @else {
             <p><strong>Você ganhou frete grátis.</strong></p>
           }
-          <div class="progress" role="progressbar" [attr.aria-valuenow]="progressoFrete()" aria-valuemin="0" aria-valuemax="100">
+          <div class="progresso" role="progressbar" [attr.aria-valuenow]="progressoFrete()" aria-valuemin="0" aria-valuemax="100">
             <span [style.width.%]="progressoFrete()"></span>
           </div>
         </div>
 
-        <div class="coupon">
+        <div class="cupom">
           <label for="cupom">Cupom de desconto</label>
           @if (cupomAplicado(); as cupom) {
-            <div class="coupon__applied">
+            <div class="cupom-aplicado">
               <span>{{ cupom }} aplicado</span>
               <button type="button" class="link" (click)="removerCupom()">Remover</button>
             </div>
           } @else {
-            <div class="coupon__row">
+            <div class="cupom-linha">
               <input #cupomInput id="cupom" type="text" placeholder="Ex.: BEMVINDO10"
                      (keydown.enter)="aplicarCupom(cupomInput.value, cupomInput)" />
-              <button type="button" class="btn" (click)="aplicarCupom(cupomInput.value, cupomInput)">
+              <button type="button" class="botao" (click)="aplicarCupom(cupomInput.value, cupomInput)">
                 Aplicar
               </button>
             </div>
             @if (erroCupom()) {
-              <p class="coupon__error" role="alert">{{ erroCupom() }}</p>
+              <p class="cupom-erro" role="alert">{{ erroCupom() }}</p>
             }
           }
         </div>
 
-        <dl class="totals">
+        <dl class="totais">
           <div>
             <dt>Subtotal</dt>
             <dd>{{ subtotal() | currency: 'BRL' : 'symbol' : '1.2-2' : 'pt-BR' }}</dd>
           </div>
           @if (desconto() > 0) {
-            <div class="totals__discount">
+            <div class="totais-desconto">
               <dt>Desconto</dt>
               <dd>− {{ desconto() | currency: 'BRL' : 'symbol' : '1.2-2' : 'pt-BR' }}</dd>
             </div>
@@ -110,16 +110,16 @@
             <dt>Frete</dt>
             <dd>{{ frete() === 0 ? 'Grátis' : (frete() | currency: 'BRL' : 'symbol' : '1.2-2' : 'pt-BR') }}</dd>
           </div>
-          <div class="totals__total">
+          <div class="totais-total">
             <dt>Total</dt>
             <dd>{{ total() | currency: 'BRL' : 'symbol' : '1.2-2' : 'pt-BR' }}</dd>
           </div>
         </dl>
 
-        <button type="button" class="btn btn--primary btn--block" (click)="finalizarCompra()">
+        <button type="button" class="botao botao-principal botao-bloco" (click)="finalizarCompra()">
           Finalizar compra
         </button>
-        <a class="summary__back" href="/">Continuar comprando</a>
+        <a class="resumo-voltar" routerLink="/produtos">Continuar comprando</a>
       </aside>
     </div>
   }

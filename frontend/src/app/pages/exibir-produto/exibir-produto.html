@@ -1,50 +1,52 @@
 <main id="Produto">
+  <section id="Galeria">
+    <div id="ImagemPrincipal">
+      <img src="/images/all-star.jpg" alt="Foto do produto" height="250">
+    </div>
+    <div id="Miniaturas">
+      <div class="Miniatura"></div>
+      <div class="Miniatura"></div>
+      <div class="Miniatura"></div>
+      <div class="Miniatura"></div>
+      <div class="Miniatura">+ 4</div>
+    </div>
+  </section>
 
-    <section id="Galeria">
-        <div id="ImagemPrincipal"></div>
+  <section id="Informacoes">
+    <h1 id="nome-produto">Produto</h1>
+    <span class="etiqueta">Linha Original Logus</span>
 
-        <div id="Miniaturas">
-            <div class="Miniatura"></div>
-            <div class="Miniatura"></div>
-            <div class="Miniatura"></div>
-            <div class="Miniatura"></div>
-            <div class="Miniatura">+ 4</div>
-        </div>
-    </section>
+    <h2 id="preco-produto">R$ 0,00</h2>
+    <p id="descricao-produto">Descrição do produto.</p>
 
-    <section id="Informacoes">
-        <h1>Produto 01</h1>
+    <p>Cores</p>
+    <div class="Opcoes">
+      <div class="Opcao OpcaoCor cor-preto selecionada" title="Preto"></div>
+      <div class="Opcao OpcaoCor cor-branco" title="Branco"></div>
+      <div class="Opcao OpcaoCor cor-vermelho" title="Vermelho"></div>
+    </div>
 
-        <span>Boas Avaliações</span>
+    <p>Tamanhos</p>
+    <div class="Opcoes">
+      <div class="Opcao OpcaoTamanho" title="38">38</div>
+      <div class="Opcao OpcaoTamanho selecionada" title="40">40</div>
+      <div class="Opcao OpcaoTamanho" title="42">42</div>
+    </div>
 
-        <h2>R$240</h2>
-        <p>Ou 3x de R$80</p>
+    <a routerLink="/exibir/produto" class="link-medidas">Guia de Medidas</a>
 
-        <p>Cores</p>
-        <div class="Opcoes">
-            <div class="Opcao"></div>
-            <div class="Opcao"></div>
-            <div class="Opcao"></div>
-        </div>
+    <button type="button" class="botao-produto">Adicionar ao Carrinho</button>
+    <button type="button" class="botao-produto">Comprar</button>
+    <p class="mensagem-produto" id="mensagem-produto" style="color: green;"></p>
 
-        <p>Tamanhos</p>
-        <div class="Opcoes">
-            <div class="Opcao"></div>
-            <div class="Opcao"></div>
-            <div class="Opcao"></div>
-        </div>
+    <div id="FreteProduto">
+      <input type="checkbox" id="calc-frete">
+      <label for="calc-frete">Calcular Frete</label>
+    </div>
 
-        <a routerLink="/exibir/produto">Guia de Medidas</a>
-
-        <button>Adicionar ao Carrinho</button>
-        <button>Comprar</button>
-
-        <div id="Frete">
-            <input type="checkbox">
-            <label>Calcular Frete</label>
-        </div>
-
-        <input type="text" placeholder="Digite seu CEP">
-    </section>
-
+    <div id="AreaFrete">
+      <input type="text" placeholder="Digite seu CEP">
+      <button type="button">OK</button>
+    </div>
+  </section>
 </main>
