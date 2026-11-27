@@ -1,7 +1,7 @@
 <main id="Produto">
   <section id="Galeria">
     <div id="ImagemPrincipal">
-      <img src="/images/all-star.jpg" alt="Foto do produto" height="250">
+      <img src="/images/all-star.jpg" [alt]="produto.nome" height="250">
     </div>
     <div id="Miniaturas">
       <div class="Miniatura"></div>
@@ -13,11 +13,11 @@
   </section>
 
   <section id="Informacoes">
-    <h1 id="nome-produto">Produto</h1>
-    <span class="etiqueta">Linha Original Logus</span>
+    <h1 id="nome-produto">{{ produto.nome }}</h1>
+    <span class="etiqueta">{{ produto.marca }}</span>
 
-    <h2 id="preco-produto">R$ 0,00</h2>
-    <p id="descricao-produto">Descrição do produto.</p>
+    <h2 id="preco-produto">{{ produto.preco | currency: 'BRL' : 'symbol' : '1.2-2' : 'pt-BR' }}</h2>
+    <p id="descricao-produto">{{ produto.descricao }}</p>
 
     <p>Cores</p>
     <div class="Opcoes">
@@ -33,11 +33,11 @@
       <div class="Opcao OpcaoTamanho" title="42">42</div>
     </div>
 
-    <a routerLink="/exibir/produto" class="link-medidas">Guia de Medidas</a>
+    <a class="link-medidas">Guia de Medidas</a>
 
-    <button type="button" class="botao-produto">Adicionar ao Carrinho</button>
-    <button type="button" class="botao-produto">Comprar</button>
-    <p class="mensagem-produto" id="mensagem-produto" style="color: green;"></p>
+    <button type="button" class="botao-produto" (click)="adicionarAoCarrinho()">Adicionar ao Carrinho</button>
+    <button type="button" class="botao-produto" (click)="comprar()">Comprar</button>
+    <p class="mensagem-produto" id="mensagem-produto" style="color: green;">{{ mensagem }}</p>
 
     <div id="FreteProduto">
       <input type="checkbox" id="calc-frete">

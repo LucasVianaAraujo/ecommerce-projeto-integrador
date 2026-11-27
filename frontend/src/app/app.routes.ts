@@ -23,7 +23,7 @@ export const routes: Routes = [
   { path: 'carrinho', component: Carrinho },
   { path: 'produtos', component: Produtos },
   { path: 'categorias', component: Categorias },
-  { path: 'exibir/produto', component: ExibirProduto },
+  { path: 'exibir/produto/:id', component: ExibirProduto },
   { path: 'perfil', component: PefilUser },
   { path: 'recuperar-senha', component: RecuperarSenha },
   { path: '', redirectTo: 'home', pathMatch: 'full' }
