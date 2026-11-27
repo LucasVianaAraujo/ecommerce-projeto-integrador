@@ -4,19 +4,47 @@
       "nome": "Guilherme Grangeiro",
       "senha": "123456",
       "email": "gui.simiao2007@gmail.com",
+      "role":  "admin",
       "id": "S1c9Ehe1PKw"
     },
     {
       "nome": "eduardo",
       "senha": "123",
       "email": "eduardo@email.com",
+      "role":  "cliente",
       "id": "btj-nT9CYEk"
     },
     {
       "nome": "lucas",
       "senha": "321",
       "email": "lucas@email.com",
-      "id": "4rGPYIvNCBU"
+      "role":  "cliente",
+      "id": "4rGPYIvNCBU",
+      "endereco": {
+        "cep": "12345678",
+        "rua": "rua",
+        "numero": "123",
+        "complemento": "comp",
+        "bairro": "abc",
+        "cidade": "dade",
+        "estado": "SP"
+      }
+    }
+  ],
+  "produtos": [
+    {
+      "nome": "Tenis",
+      "marca": "Logus",
+      "preco": 230,
+      "descricao": "Tenis preto",
+      "id": "zXfcfWtxn9o"
+    },
+    {
+      "nome": "Tenis",
+      "marca": "Adidas",
+      "preco": 250,
+      "descricao": "Tenis Adidas",
+      "id": "5jVjYyg6di4"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"

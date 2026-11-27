@@ -69,6 +69,12 @@
   color: #444444;
 }
 
+.acoes-cabecalho {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
 /* Botão Editar Informações em Amarelo OLDSHOES */
 .btn-editar-info {
   background-color: #f7c44d;
@@ -84,6 +90,25 @@
 
 .btn-editar-info:hover {
   background-color: #e5b23b;
+  transform: translateY(-1px);
+}
+
+/* Botão Sair */
+.btn-sair {
+  background-color: #dcdcdc;
+  color: #111111;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.btn-sair:hover {
+  background-color: #111111;
+  color: #ffffff;
   transform: translateY(-1px);
 }
 
