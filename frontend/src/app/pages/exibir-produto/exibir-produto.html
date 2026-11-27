@@ -1,50 +1,37 @@
 <main id="Produto">
+  <section id="Galeria">
+    <div id="ImagemPrincipal">
+      <img [src]="produto.imagem" [alt]="produto.nome" height="250">
+    </div>
+    <div id="Miniaturas">
+      <div class="Miniatura"></div>
+      <div class="Miniatura"></div>
+      <div class="Miniatura"></div>
+      <div class="Miniatura"></div>
+      <div class="Miniatura">+ 4</div>
+    </div>
+  </section>
 
-    <section id="Galeria">
-        <div id="ImagemPrincipal"></div>
+  <section id="Informacoes">
+    <h1 id="nome-produto">{{ produto.nome }}</h1>
+    <span class="etiqueta">{{ produto.marca }}</span>
 
-        <div id="Miniaturas">
-            <div class="Miniatura"></div>
-            <div class="Miniatura"></div>
-            <div class="Miniatura"></div>
-            <div class="Miniatura"></div>
-            <div class="Miniatura">+ 4</div>
-        </div>
-    </section>
+    <h2 id="preco-produto">{{ produto.preco | currency: 'BRL' : 'symbol' : '1.2-2' : 'pt-BR' }}</h2>
+    <p id="descricao-produto">{{ produto.descricao }}</p>
 
-    <section id="Informacoes">
-        <h1>Produto 01</h1>
+    <button type="button" class="botao-produto" (click)="adicionarAoCarrinho()">Adicionar ao Carrinho</button>
+    <button type="button" class="botao-produto" (click)="comprar()">Comprar</button>
+    <p class="mensagem-produto" id="mensagem-produto" style="color: green;">{{ mensagem }}</p>
 
-        <span>Boas Avaliações</span>
+    <div id="FreteProduto">
+      <input type="checkbox" id="calc-frete">
+      <label for="calc-frete">Calcular Frete</label>
+    </div>
 
-        <h2>R$240</h2>
-        <p>Ou 3x de R$80</p>
-
-        <p>Cores</p>
-        <div class="Opcoes">
-            <div class="Opcao"></div>
-            <div class="Opcao"></div>
-            <div class="Opcao"></div>
-        </div>
-
-        <p>Tamanhos</p>
-        <div class="Opcoes">
-            <div class="Opcao"></div>
-            <div class="Opcao"></div>
-            <div class="Opcao"></div>
-        </div>
-
-        <a routerLink="/exibir/produto">Guia de Medidas</a>
-
-        <button>Adicionar ao Carrinho</button>
-        <button>Comprar</button>
-
-        <div id="Frete">
-            <input type="checkbox">
-            <label>Calcular Frete</label>
-        </div>
-
-        <input type="text" placeholder="Digite seu CEP">
-    </section>
-
+    <div id="AreaFrete">
+      <input type="text" name="cep" placeholder="Digite seu CEP" [(ngModel)]="cep">
+      <button type="button" (click)="calcularFrete()">OK</button>
+    </div>
+    <p class="mensagem-produto">{{ mensagemFrete }}</p>
+  </section>
 </main>

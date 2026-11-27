@@ -1,159 +1,280 @@
+.Produto {
+  display: block;
+  background-color: #f2a900;
+  padding-bottom: 2vh;
+}
+
+.Produto:hover {
+  background-color: #dd9b01;
+}
+
+.Produto p {
+  color: white;
+  margin: 2vh 5% 1vh;
+}
+
+.Produto strong {
+  color: white;
+  margin-left: 5%;
+}
+
 #Produto {
-    display: flex;
-    margin-left: 5vw;
-    margin-right: 5vw;
-    justify-content: space-between;
-    gap: 3vw;
-    height: 81vh;
-    margin-top: 3vh;
+  display: flex;
+  justify-content: space-between;
+  gap: 3vw;
+  min-height: 78vh;
+  width: 90%;
+  margin: 3vh auto;
+  animation: aparecer 0.5s;
 }
 
 #Galeria {
-    display: flex;
-    width: 50%;
-    height: 81vh;
-    align-items: flex-end;
-    flex-direction: column;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  width: 50%;
 }
 
 #ImagemPrincipal {
-    width: 80%;
-    height: 60vh;
-    max-height: 65%;
-    box-sizing: border-box;
-    flex-shrink: 1;
-    background-color: #d9d9d9;
-    border-radius: 0.4vw;
-    box-shadow: 0 0.2vh 0.3vw #bbb;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 80%;
+  height: 55vh;
+  background: radial-gradient(circle, #ffffff 45%, #f0f0f3 100%);
+  border: 1px solid #e2e2e6;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(30, 30, 36, 0.06);
+  overflow: hidden;
+  transition: border-color 0.2s;
+}
+
+#ImagemPrincipal:hover {
+  border-color: #f2a900;
+}
+
+#ImagemPrincipal img {
+  height: 48vh;
+  max-width: 100%;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+  transition: transform 0.3s;
 }
 
 #Miniaturas {
-    display: flex;
-    margin-top: 2vh;
-    width: 80%;
-    gap: 2vh;
+  display: flex;
+  gap: 2vh;
+  width: 80%;
+  margin-top: 2vh;
 }
 
 .Miniatura {
-    width: 3vw;
-    height: 3vw;
-    flex-shrink: 0;
-    aspect-ratio: 1;
-    background-color: #d9d9d9;
-    border-radius: 0.4vw;
-    box-shadow: 0 0.2vh 0.3vw #bbb;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    font-size: 1.2vw;
-    transition: 0.2s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 3.2vw;
+  height: 3.2vw;
+  background-color: #ffffff;
+  color: #1e1e24;
+  font-weight: bold;
+  border: 1px solid #e2e2e6;
+  border-radius: 8px;
+  font-size: 1.1vw;
+  cursor: pointer;
+  transition: all 0.2s;
 }
 
 .Miniatura:hover {
-    background-color: #777;
-    cursor: pointer;
+  border-color: #f2a900;
+  background-color: rgba(242, 169, 0, 0.15);
+  transform: scale(1.08);
 }
 
 #Informacoes {
-    width: 50%;
-    height: 100%;
-    min-width: 0;
+  width: 50%;
 }
 
 #Informacoes h1 {
-    font-size: 2vw;
-    line-height: 1;
-    margin: 0 0 1vh;
+  font-size: 2vw;
+  line-height: 1.2;
+  color: #1e1e24;
+  margin-bottom: 1.2vh;
 }
 
-#Informacoes span {
-    background-color: #d9d9d9;
-    padding: 0.4vh 0.4vw;
-    border-radius: 0.4vw;
-    box-shadow: 0 0.2vh 0.3vw #bbb;
-    font-size: 0.8vw;
+.etiqueta {
+  display: inline-block;
+  background-color: rgba(242, 169, 0, 0.2);
+  color: #1e1e24;
+  border: 1px solid #f2a900;
+  border-radius: 6px;
+  padding: 0.4vh 0.8vw;
+  font-size: 0.85vw;
+  font-weight: 600;
 }
 
 #Informacoes h2 {
-    font-size: 1.5vw;
-    margin-top: 1vh;
+  font-size: 1.8vw;
+  color: #1e1e24;
+  margin-top: 1.5vh;
+  margin-bottom: 0.5vh;
 }
 
 #Informacoes p {
-    font-size: 1vw;
+  font-size: 1vw;
+  color: #5c5c66;
+  margin-top: 0.8vh;
 }
 
-.Opcoes {
-    display: flex;
-    gap: 0.6vw;
+
+
+
+
+
+
+
+
+#Informacoes button.botao-produto {
+  display: block;
+  width: 70%;
+  height: 5.5vh;
+  margin-bottom: 1.2vh;
+  border: 2px solid #f2a900;
+  border-radius: 8px;
+  background-color: #f2a900;
+  color: #1e1e24;
+  font-size: 1.1vw;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.2s;
 }
 
-.Opcao {
-    width: 2vw;
-    height: 2vw;
-    flex-shrink: 0;
-    aspect-ratio: 1;
-    background-color: #d9d9d9;
-    border-radius: 0.4vw;
-    box-shadow: 0 0.2vh 0.3vw #bbb;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    font-size: 1.2vw;
-    transition: 0.2s;
+#Informacoes button.botao-produto:hover {
+  background-color: #dd9b01;
+  border-color: #dd9b01;
+  transform: translateY(-2px);
 }
 
-.Opcao:hover {
-    background-color: #777;
-    cursor: pointer;
+#Informacoes button.botao-produto:nth-of-type(2) {
+  background-color: #1e1e24;
+  border-color: #1e1e24;
+  color: #ffffff;
 }
 
-#Informacoes a {
-    display: block;
-    color: black;
-    font-size: 0.8vw;
-    margin: 0.7vh 0 1vh;
+#Informacoes button.botao-produto:nth-of-type(2):hover {
+  background-color: #2d2d36;
+  border-color: #f2a900;
+  color: #f2a900;
 }
 
-#Informacoes button {
-    width: 70%;
-    height: 5vh;
-    margin-bottom: 1vh;
-    border: none;
-    border-radius: 0.4vw;
-    background-color: #d9d9d9;
-    box-shadow: 0 0.2vh 0.3vw #bbb;
-    font-size: 1.2vw;
-    font-weight: bold;
-    transition: 0.2s;
+#FreteProduto {
+  display: flex;
+  align-items: center;
+  gap: 0.6vw;
+  margin-top: 1.5vh;
+  font-size: 1vw;
+  font-weight: 600;
+  color: #1e1e24;
 }
 
-#Informacoes button:hover {
-    background-color: #777;
-    cursor: pointer;
+#FreteProduto input[type="checkbox"] {
+  accent-color: #f2a900;
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
 }
 
-#Frete {
-    display: flex;
-    align-items: center;
-    gap: 0.6vw;
-    margin-bottom: 0.8vh;
-    font-size: 1vw;
+#AreaFrete {
+  display: flex;
+  gap: 0.5vw;
+  width: 70%;
+  margin-top: 0.8vh;
+  animation: aparecer 0.4s;
 }
 
-#Frete input {
-    width: 1.2vw;
-    height: 1.2vw;
-    margin: 0;
+#AreaFrete input {
+  flex: 1;
+  padding: 1vh 0.8vw;
+  border: 1px solid #e2e2e6;
+  border-radius: 8px;
+  background-color: #ffffff;
+  color: #1e1e24;
+  font-size: 1vw;
+  outline: none;
 }
 
-#Informacoes input[type="text"] {
-    width: 70%;
-    box-sizing: border-box;
-    padding: 0.8vh 0.6vw;
-    border: none;
-    border-radius: 0.4vw;
-    background-color: #d9d9d9;
-    box-shadow: 0 0.2vh 0.3vw #bbb;
-    font-size: 1vw;
+#AreaFrete input:focus {
+  border-color: #f2a900;
+}
+
+#AreaFrete button {
+  padding: 1vh 1.2vw;
+  border: none;
+  border-radius: 8px;
+  background-color: #1e1e24;
+  color: #f2a900;
+  font-weight: bold;
+  font-size: 1vw;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+#AreaFrete button:hover {
+  background-color: #2d2d36;
+}
+
+.mensagem-produto {
+  font-size: 1vw;
+  font-weight: 600;
+  margin-top: 1vh;
+}
+
+@media (max-width: 900px) {
+  #Produto {
+    flex-direction: column;
+  }
+
+  #Galeria,
+  #Informacoes {
+    width: 100%;
+  }
+
+  #ImagemPrincipal,
+  #Miniaturas {
+    width: 100%;
+  }
+
+  .Miniatura {
+    width: 10vw;
+    height: 10vw;
+    font-size: 3.5vw;
+  }
+
+
+  #Informacoes h1 {
+    font-size: 6vw;
+  }
+
+  #Informacoes h2 {
+    font-size: 5vw;
+  }
+
+  #Informacoes p,
+  .etiqueta,
+  #FreteProduto,
+  .mensagem-produto,
+  #AreaFrete input,
+  #AreaFrete button {
+    font-size: 3.5vw;
+  }
+
+  #Informacoes button.botao-produto {
+    width: 100%;
+    font-size: 4vw;
+  }
+
+  #AreaFrete {
+    width: 100%;
+  }
 }

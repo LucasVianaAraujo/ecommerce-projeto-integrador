@@ -1,167 +1,86 @@
-/* .BreadCrump {
-    display: flex;
-    width: 100%;
-    height: 2vh;
-    background-color: gray;
-    align-items: center;
-    color: white;
-    font-size: 1.5vh;
-}
-
-.CarrosselFundo {
-    display: flex;
-    width: 76vw;
-    justify-self: center;
-    height: 50vh;
-    padding-bottom: 13vh;
-    padding-left: 5vh;
-    border: black 0.2vh solid;
-    border-radius: 0.5vh;
-}
-
-.ElementosDoCarrossel {
-    display: flex;
-    width: 60%;
-    align-self: center;
-    height: 50vh;
-}
-
-.Botões {
-    display: flex;
-    width: 50%;
-    height: 50vh;
-    gap: 2vh;
-    align-items: flex-end;
-}
-
-.Botões button {
-    display: flex;
-    transition: all 0.5s;
-    height: 5vh;
-    width: 50%;
-    box-shadow: 0 1vw 20vh rgba(0, 0, 0, 0.699);
-    justify-content: center;
-    align-items: center;
-    border-radius: 0.5vh;
-    color: white;
-    cursor: pointer;
-    font-size: 2vh;
-    border: none;
-    outline: none;
-    background-color: #787878;
-}
-
-.Botões button:hover {
-    transform: translateY(-0.5vh);
-}
-
-.OutrosProdutos {
-    display: flex;
-    margin-top: 5vh;
-    justify-self: center;
-    width: 76vw;
-    height: 15vh;
-}
-
-.ListaDeProdutos {
-    display: flex;
-    width: 100%;
-    flex-direction: row;
-    justify-content: space-between;
-    align-items: center;
-    gap: 2vh;
-}
-
-.BlocoProduto {
-    box-shadow: 0 1vw 20vh rgba(0, 0, 0, 0.699);
-    display: flex;
-    width: 15vw;
-    height: 100%;
-    background-color: #787878;
-}
-
-.ProdutosEmAlta {
-    display: flex;
-    width: 76vw;
-    min-height: 15vh;
-    margin-top: 4vh;
-    justify-self: center;
-}
-
-.Produtos {
-    display: flex;
-}
-
-.ServiçosDoSite {
-    display: flex;
-    width: 76vw;
-    min-height: 15vh;
-    margin-top: 4vh;
-    justify-self: center;
-} */
-
-main {
+.conteudo {
     width: 90%;
-    margin: auto;
+    margin: 3vh auto;
 }
 
 #Banner {
     display: flex;
+    align-items: center;
     width: 100%;
     height: 40vh;
-    background-color: #f2a900;
-    margin-bottom: 3vh;
-    align-items: center;
     padding: 5%;
-    background-image: url('/images/wallpaper.png');
+    background-color: #1e1e24;
+    background-image: linear-gradient(90deg, rgba(20, 20, 24, 0.85) 0%, rgba(20, 20, 24, 0.35) 100%),
+        url("/images/wallpaper.png");
+    background-size: cover;
+    background-position: center;
 }
 
-#BannerTexto {
-    color: white;
+.banner-texto {
+    color: #ffffff;
 }
 
-#BannerTexto h1 {
-    font-size: 5vw;
-    margin: 0 0 2vh 0;
-}
-
-#BannerTexto p {
-    font-size: 1.5vw;
+.banner-texto p {
+    font-size: 2vw;
+    font-weight: bold;
     margin-bottom: 3vh;
 }
 
-#BannerTexto button {
+.botao-banner {
+    display: inline-block;
     padding: 1.5vh 2vw;
-    border: none;
     background-color: #f2a900;
-    color: black;
+    color: #1e1e24;
     font-weight: bold;
+    border: 2px solid #f2a900;
+    border-radius: 8px;
+    text-decoration: none;
     cursor: pointer;
 }
 
-#Categorias {
+.botao-banner:hover {
+    background-color: #dd9b01;
+    border-color: #dd9b01;
+}
+
+#CategoriasHome {
     display: flex;
     gap: 2%;
     margin-bottom: 5vh;
 }
 
-.Categoria {
-    width: 25%;
-    height: 9vh;
-    background-color: #d9d9d9;
+.CategoriaHome {
     display: flex;
     align-items: center;
     justify-content: center;
+    width: 25%;
+    height: 9vh;
+    background-color: #d9d9d9;
+    color: #1e1e24;
     font-size: 1.2vw;
     font-weight: bold;
+    border: 1px solid #e2e2e6;
+    border-bottom: 4px solid transparent;
+    border-radius: 10px;
+    text-decoration: none;
+    cursor: pointer;
 }
 
-h2 {
+.CategoriaHome:hover {
+    background-color: #ffffff;
+    border-color: #f2a900;
+    border-bottom: 4px solid #f2a900;
+}
+
+.titulo-secao {
     font-size: 1.6vw;
+    color: #1e1e24;
     margin-bottom: 2vh;
+    padding-left: 12px;
+    border-left: 5px solid #f2a900;
 }
 
-#Produtos {
+.lista-produtos {
     display: grid;
     grid-template-columns: repeat(6, 1fr);
     gap: 1.5%;
@@ -169,57 +88,66 @@ h2 {
 }
 
 .Produto {
-    background-color: #f2a900;
+    display: block;
+    background-color: #ffffff;
+    border: 1px solid #e2e2e6;
+    border-radius: 12px;
     padding-bottom: 2vh;
     cursor: pointer;
-    transition: 0.2s;
+}
+
+.Produto:hover {
+    border-color: #f2a900;
 }
 
 .ProdutoImagem {
     display: flex;
-    justify-content: center;
     align-items: center;
+    justify-content: center;
     height: 20vh;
-    background-color: white;
     margin: 5%;
+    background-color: #ffffff;
+    border-radius: 8px;
+    overflow: hidden;
 }
 
 .ProdutoImagem img {
     height: 18vh;
-    background-color: white;
-    margin: 5%;
+    max-width: 100%;
+    object-fit: contain;
 }
 
 .Produto p {
-    color: white;
+    color: #1e1e24;
     margin: 2vh 5% 1vh;
 }
 
 .Produto strong {
-    color: white;
+    color: #1e1e24;
+    background-color: rgba(242, 169, 0, 0.25);
+    padding: 3px 8px;
+    border-radius: 6px;
     margin-left: 5%;
 }
 
-.Produto:hover {
-    background-color: #dd9b01;
-}
-
-
-#Servicos {
+#ServicosHome {
     display: flex;
     gap: 2%;
     margin-bottom: 6vh;
 }
 
-#Servicos div {
-    width: 33.33%;
-    height: 13vh;
-    background-color: #d9d9d9;
+#ServicosHome div {
     display: flex;
     align-items: center;
     justify-content: center;
+    width: 33.33%;
+    height: 13vh;
+    background-color: #d9d9d9;
+    color: #1e1e24;
     font-size: 1.2vw;
     font-weight: bold;
+    border-left: 5px solid #f2a900;
+    border-radius: 10px;
 }
 
 #Avaliacoes {
@@ -230,50 +158,152 @@ h2 {
 .Avaliacao {
     width: 50%;
     min-height: 16vh;
-    background-color: #d9d9d9;
+    background-color: #ffffff;
+    border: 1px solid #e2e2e6;
+    border-top: 4px solid #f2a900;
+    border-radius: 10px;
     padding: 2%;
-    box-sizing: border-box;
 }
 
 .Avaliacao h3 {
-    margin-top: 0;
+    color: #1e1e24;
+    margin-bottom: 1vh;
+}
+
+.Avaliacao p {
+    color: #5c5c66;
 }
 
 #Indicadores {
     text-align: center;
-    color: #cfcfcf;
+    color: #f2a900;
     margin: 2vh 0 5vh;
-    letter-spacing: 0.5vw;
 }
 
 #Newsletter {
-    background-color: #d9d9d9;
-    padding: 4vh 5%;
     display: flex;
     align-items: center;
     justify-content: space-between;
     gap: 3%;
+    padding: 4vh 5%;
+    background-color: #1e1e24;
+    color: #ffffff;
 }
 
 #Newsletter h3 {
-    margin: 0 0 1vh;
     font-size: 1.3vw;
+    color: #f2a900;
+    margin-bottom: 1vh;
 }
 
 #Newsletter p {
-    margin: 0;
+    color: #d1d1d6;
 }
 
 #Newsletter input {
     width: 25%;
     padding: 1.5vh;
-    border: none;
+    border: 2px solid transparent;
+    border-radius: 8px;
+    background-color: #ffffff;
+    color: #1e1e24;
+}
+
+#Newsletter input:focus {
+    border-color: #f2a900;
 }
 
 #Newsletter button {
     padding: 1.5vh 3%;
     border: none;
-    background-color: #777;
-    color: white;
+    border-radius: 8px;
+    background-color: #f2a900;
+    color: #1e1e24;
     font-weight: bold;
+    cursor: pointer;
+}
+
+#Newsletter button:hover {
+    background-color: #dd9b01;
+}
+
+.mensagem-newsletter {
+    font-size: 0.9vw;
+    color: #f2a900;
+    margin-top: 1vh;
+}
+
+#Produto {
+    display: flex;
+    justify-content: space-between;
+    gap: 3vw;
+    min-height: 78vh;
+    margin: 3vh 5vw;
+}
+
+@media (max-width: 900px) {
+    .lista-produtos {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 3%;
+    }
+
+    #CategoriasHome,
+    #ServicosHome,
+    #Avaliacoes,
+    #Newsletter {
+        flex-direction: column;
+        gap: 2vh;
+    }
+
+    .CategoriaHome,
+    #ServicosHome div,
+    .Avaliacao,
+    #Newsletter input {
+        width: 100%;
+    }
+
+    .banner-texto p,
+    .titulo-secao,
+    #Newsletter h3 {
+        font-size: 5vw;
+    }
+
+    .CategoriaHome,
+    #ServicosHome div,
+    .mensagem-newsletter {
+        font-size: 3.5vw;
+    }
+
+    #Produto {
+        flex-direction: column;
+    }
+}
+
+.conteudo,
+#Produto,
+#Banner {
+    animation: aparecer 0.5s;
+}
+
+.Produto,
+.CategoriaHome,
+.botao-banner {
+    transition: all 0.2s;
+}
+
+.Produto:hover {
+    transform: translateY(-6px);
+}
+
+.ProdutoImagem img {
+    transition: transform 0.3s;
+}
+
+.Produto:hover .ProdutoImagem img {
+    transform: scale(1.08);
+}
+
+.CategoriaHome:hover,
+.botao-banner:hover {
+    transform: translateY(-3px);
 }
