@@ -19,7 +19,7 @@
       @for (produto of listaProdutos; track produto.id) {
         <div [routerLink]="['/exibir/produto', produto.id]" class="Produto">
           <div class="ProdutoImagem">
-            <img src="/images/all-star.jpg" [alt]="produto.nome">
+            <img [src]="produto.imagem" [alt]="produto.nome">
           </div>
           <p>{{ produto.nome }}</p>
           <strong>{{ produto.preco | currency: 'BRL' : 'symbol' : '1.2-2' : 'pt-BR' }}</strong>
@@ -52,13 +52,3 @@
     <div id="Indicadores">● ● ● ●</div>
   </section>
 </div>
-
-<section id="Newsletter">
-  <div>
-    <h3>Quer receber todas as novidades em primeira mão?</h3>
-    <p>Cadastre seu e-mail e fique por dentro das novidades.</p>
-  </div>
-
-  <input type="email" placeholder="Seu e-mail">
-  <button>Enviar</button>
-</section>

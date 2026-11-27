@@ -43,6 +43,16 @@
       placeholder="Descrição do Produto..."
     />
 
+    <label for="imagem">Imagem (URL ou caminho)</label>
+    <input
+      class="input-simples"
+      id="imagem"
+      name="imagem"
+      type="text"
+      [(ngModel)]="produto.imagem"
+      placeholder="Ex.: /images/all-star.jpg"
+    />
+
     <button
       type="button"
       class="input-submeter"

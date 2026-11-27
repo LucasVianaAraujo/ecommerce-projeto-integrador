@@ -5,14 +5,16 @@
       "marca": "Logus",
       "preco": 230,
       "descricao": "Tenis preto",
+      "imagem": "/images/all-star.jpg",
       "id": "zXfcfWtxn9o"
     },
     {
-      "nome": "Tenis",
-      "marca": "Adidas",
-      "preco": 250,
-      "descricao": "Tenis Adidas",
-      "id": "5jVjYyg6di4"
+      "imagem": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600",
+      "nome": "Logus",
+      "marca": "logus",
+      "preco": 123,
+      "descricao": "logus",
+      "id": "TYC9fOnZbag"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"

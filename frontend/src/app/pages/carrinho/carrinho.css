@@ -58,26 +58,27 @@
 }
 
 .item-miniatura {
-  display: flex;
-  align-items: center;
-  justify-content: center;
+  overflow: hidden;
   width: 84px;
   height: 84px;
   border-radius: 8px;
-  color: rgba(255, 255, 255, 0.9);
-  font-size: 1.8rem;
-  font-weight: 600;
+}
+
+.item-miniatura img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }
 
 .item-info h2 {
   margin: 0 0 4px;
-  font-size: 1rem;
+  font-size: 1.35rem;
   color: #1e1e24;
 }
 
 .item-variacao {
-  margin: 0 0 8px;
-  font-size: 0.875rem;
+  margin: 0 0 6px;
+  font-size: 1.05rem;
   color: #5c5c66;
 }
 
@@ -94,10 +95,7 @@
   padding: 3px 8px;
   border-radius: 6px;
   align-self: flex-end;
-}
-
-.item-preco small {
-  color: #5c5c66;
+  font-size: 1.3rem;
 }
 
 .quantidade {
@@ -130,9 +128,10 @@
 
 .quantidade span {
   min-width: 34px;
+  padding: 0 12px;
   text-align: center;
+  font-size: 1.1rem;
   color: #1e1e24;
-  font-variant-numeric: tabular-nums;
 }
 
 .botao {
@@ -179,7 +178,7 @@
   background-color: transparent;
   border: none;
   font: inherit;
-  font-size: 0.875rem;
+  font-size: 1rem;
   text-decoration: underline;
   color: #b3382c;
   cursor: pointer;
@@ -208,88 +207,8 @@
 
 .resumo h2 {
   margin: 0 0 18px;
-  font-size: 1.15rem;
+  font-size: 1.25rem;
   color: #1e1e24;
-}
-
-.frete {
-  margin-bottom: 20px;
-  font-size: 0.9rem;
-  color: #1e1e24;
-}
-
-.frete p {
-  margin: 0 0 8px;
-}
-
-.progresso {
-  height: 6px;
-  background-color: #d9d9d9;
-  border-radius: 4px;
-  overflow: hidden;
-}
-
-.progresso span {
-  display: block;
-  height: 100%;
-  background-color: #f2a900;
-  transition: width 0.5s;
-}
-
-.cupom {
-  margin-bottom: 20px;
-}
-
-.cupom label {
-  display: block;
-  margin-bottom: 6px;
-  font-size: 0.875rem;
-  font-weight: 600;
-  color: #1e1e24;
-}
-
-.cupom-linha {
-  display: flex;
-  gap: 8px;
-}
-
-.cupom-linha input {
-  flex: 1;
-  min-width: 0;
-  padding: 10px 12px;
-  border: 1px solid #e2e2e6;
-  border-radius: 8px;
-  font: inherit;
-  color: #1e1e24;
-  text-transform: uppercase;
-}
-
-.cupom-linha input:focus {
-  border-color: #f2a900;
-}
-
-.cupom-aplicado {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding: 10px 12px;
-  background-color: rgba(242, 169, 0, 0.25);
-  border: 1px solid #f2a900;
-  border-radius: 8px;
-  color: #1e1e24;
-  font-weight: 600;
-  animation: aparecer 0.3s;
-}
-
-.cupom-aplicado .link {
-  background-color: transparent;
-}
-
-.cupom-erro {
-  margin-top: 6px;
-  font-size: 0.85rem;
-  color: #b3382c;
-  animation: aparecer 0.3s;
 }
 
 .totais {
@@ -311,12 +230,6 @@
 .totais dd {
   margin: 0;
   color: #1e1e24;
-  font-variant-numeric: tabular-nums;
-}
-
-.totais-desconto dd {
-  color: #1e1e24;
-  font-weight: 600;
 }
 
 .totais-total {

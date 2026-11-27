@@ -21,8 +21,7 @@ export class Home implements OnInit {
       next: (produtos) => {
         this.listaProdutos = produtos;
         this.cdr.markForCheck();
-      },
-      error: (erro) => console.error('Erro ao buscar produtos:', erro)
+      }
     });
   }
 }

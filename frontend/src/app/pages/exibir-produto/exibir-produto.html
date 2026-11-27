@@ -1,7 +1,7 @@
 <main id="Produto">
   <section id="Galeria">
     <div id="ImagemPrincipal">
-      <img src="/images/all-star.jpg" [alt]="produto.nome" height="250">
+      <img [src]="produto.imagem" [alt]="produto.nome" height="250">
     </div>
     <div id="Miniaturas">
       <div class="Miniatura"></div>
@@ -19,22 +19,6 @@
     <h2 id="preco-produto">{{ produto.preco | currency: 'BRL' : 'symbol' : '1.2-2' : 'pt-BR' }}</h2>
     <p id="descricao-produto">{{ produto.descricao }}</p>
 
-    <p>Cores</p>
-    <div class="Opcoes">
-      <div class="Opcao OpcaoCor cor-preto selecionada" title="Preto"></div>
-      <div class="Opcao OpcaoCor cor-branco" title="Branco"></div>
-      <div class="Opcao OpcaoCor cor-vermelho" title="Vermelho"></div>
-    </div>
-
-    <p>Tamanhos</p>
-    <div class="Opcoes">
-      <div class="Opcao OpcaoTamanho" title="38">38</div>
-      <div class="Opcao OpcaoTamanho selecionada" title="40">40</div>
-      <div class="Opcao OpcaoTamanho" title="42">42</div>
-    </div>
-
-    <a class="link-medidas">Guia de Medidas</a>
-
     <button type="button" class="botao-produto" (click)="adicionarAoCarrinho()">Adicionar ao Carrinho</button>
     <button type="button" class="botao-produto" (click)="comprar()">Comprar</button>
     <p class="mensagem-produto" id="mensagem-produto" style="color: green;">{{ mensagem }}</p>
@@ -45,8 +29,9 @@
     </div>
 
     <div id="AreaFrete">
-      <input type="text" placeholder="Digite seu CEP">
-      <button type="button">OK</button>
+      <input type="text" name="cep" placeholder="Digite seu CEP" [(ngModel)]="cep">
+      <button type="button" (click)="calcularFrete()">OK</button>
     </div>
+    <p class="mensagem-produto">{{ mensagemFrete }}</p>
   </section>
 </main>

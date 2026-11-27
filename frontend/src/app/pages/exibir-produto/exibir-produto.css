@@ -36,6 +36,7 @@
 }
 
 #ImagemPrincipal {
+  overflow: hidden;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -55,6 +56,7 @@
 
 #ImagemPrincipal img {
   height: 48vh;
+  max-width: 100%;
   object-fit: contain;
   mix-blend-mode: multiply;
   transition: transform 0.3s;
@@ -125,64 +127,13 @@
   margin-top: 0.8vh;
 }
 
-.Opcoes {
-  display: flex;
-  gap: 0.6vw;
-  margin-bottom: 1.2vh;
-}
 
-.Opcao {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  flex-shrink: 0;
-  width: 2.4vw;
-  height: 2.4vw;
-  border: 2px solid #e2e2e6;
-  border-radius: 8px;
-  background-color: #ffffff;
-  color: #1e1e24;
-  font-size: 0.9vw;
-  font-weight: bold;
-  cursor: pointer;
-  transition: all 0.2s;
-}
 
-.Opcao:hover {
-  border-color: #f2a900;
-  transform: scale(1.08);
-}
 
-.Opcao.selecionada {
-  border: 2px solid #f2a900;
-  box-shadow: 0 0 0 2px rgba(242, 169, 0, 0.35);
-}
 
-.cor-preto {
-  background-color: #222222;
-}
 
-.cor-branco {
-  background-color: #ffffff;
-}
 
-.cor-vermelho {
-  background-color: #c0392b;
-}
 
-.link-medidas {
-  display: inline-block;
-  font-size: 0.85vw;
-  font-weight: 600;
-  margin: 0.7vh 0 1.5vh;
-  color: #1e1e24;
-  text-decoration: underline;
-  cursor: pointer;
-}
-
-.link-medidas:hover {
-  color: #dd9b01;
-}
 
 #Informacoes button.botao-produto {
   display: block;
@@ -300,11 +251,6 @@
     font-size: 3.5vw;
   }
 
-  .Opcao {
-    width: 8vw;
-    height: 8vw;
-    font-size: 3.5vw;
-  }
 
   #Informacoes h1 {
     font-size: 6vw;
@@ -316,7 +262,6 @@
 
   #Informacoes p,
   .etiqueta,
-  .link-medidas,
   #FreteProduto,
   .mensagem-produto,
   #AreaFrete input,

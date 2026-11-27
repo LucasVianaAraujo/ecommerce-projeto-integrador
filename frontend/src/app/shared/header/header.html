@@ -16,17 +16,9 @@
         <mat-icon>inventory_2</mat-icon>
         <span class="nav-text">Produtos</span>
       </a>
-      <a routerLink="/marcas" routerLinkActive="active" title="Marcas">
+      <a routerLink="/categorias" routerLinkActive="active" title="Marcas">
         <mat-icon>sell</mat-icon>
-        <span class="nav-text">Marcas</span>
-      </a>
-      <a routerLink="/ofertas" routerLinkActive="active" title="Ofertas">
-        <mat-icon>local_offer</mat-icon>
-        <span class="nav-text">Ofertas</span>
-      </a>
-      <a routerLink="/contato" routerLinkActive="active" title="Contato">
-        <mat-icon>mail</mat-icon>
-        <span class="nav-text">Contato</span>
+        <span class="nav-text">Categorias</span>
       </a>
     </nav>
 
@@ -34,8 +26,8 @@
     <div 
       class="search-container" 
       [class.open]="isSearchOpen"
-      (mouseenter)="openSearch()"
-      (mouseleave)="closeSearch()"
+      (mouseenter)="isSearchOpen = true"
+      (mouseleave)="isSearchOpen = false"
     >
       <div class="search-circle">
         <mat-icon class="search-icon">search</mat-icon>
@@ -45,7 +37,6 @@
         <input 
           type="search" 
           placeholder="O que você está procurando?" 
-          #searchInput
         />
         <button type="button" class="submit-search-btn">
           <mat-icon>search</mat-icon>
@@ -55,10 +46,6 @@
 
     <!-- Ações da Direita (Compactam texto, mantém ícones) -->
     <div class="header-actions">
-      <a routerLink="/favoritos" class="action-item" title="Favoritos">
-        <mat-icon>favorite_border</mat-icon>
-        <span class="nav-text">Favoritos</span>
-      </a>
       <a routerLink="/carrinho" class="action-item" title="Carrinho">
         <mat-icon>shopping_cart</mat-icon>
         <span class="nav-text">Carrinho</span>

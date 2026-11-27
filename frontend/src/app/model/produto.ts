@@ -1,7 +1,8 @@
 export interface Produto {
-    id?: number;
-    nome: string;
-    marca: string;
-    preco: number;
-    descricao: string;
+  id?: string;
+  nome: string;
+  marca: string;
+  preco: number;
+  descricao: string;
+  imagem: string;
 }

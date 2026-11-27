@@ -108,10 +108,13 @@
     margin: 5%;
     background-color: #ffffff;
     border-radius: 8px;
+    overflow: hidden;
 }
 
 .ProdutoImagem img {
     height: 18vh;
+    max-width: 100%;
+    object-fit: contain;
 }
 
 .Produto p {
